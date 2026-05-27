@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card">
+
+    <div class="card-body">
+
+        <h2>Dashboard</h2>
+
+        <hr>
+
+        <h4>Welcome, {{ current_user.username }}</h4>
+
+        <p>Email: {{ current_user.email }}</p>
+
+        <p>Last Login: {{ current_user.last_login }}</p>
+
+        {% if not current_user.is_2fa_enabled %}
+
+            <a href="/setup-2fa"
+               class="btn btn-warning">
+
+               Setup 2FA
+
+            </a>
+
+        {% else %}
+
+            <span class="badge bg-success">
+                2FA Enabled
+            </span>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+{% endblock %}

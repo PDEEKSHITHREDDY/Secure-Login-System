@@ -1,0 +1,10 @@
+Flask
+Flask-Login
+Flask-WTF
+WTForms
+Flask-SQLAlchemy
+bcrypt
+email-validator
+pyotp
+qrcode
+Pillow
